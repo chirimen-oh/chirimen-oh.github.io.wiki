@@ -1,1 +1,2 @@
-Welcome to the chirimen-oh.github.io wiki!
+- peripherals[(en)](https://github.com/chirimen-oh/chirimen-oh.github.io/wiki/peripherals(en)) [(ja)](https://github.com/chirimen-oh/chirimen-oh.github.io/wiki/peripherals(ja))
+- parts(en) (ja)
