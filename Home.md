@@ -1,2 +1,2 @@
 - peripherals[(en)](https://github.com/chirimen-oh/chirimen-oh.github.io/wiki/peripherals(en)) [(ja)](https://github.com/chirimen-oh/chirimen-oh.github.io/wiki/peripherals(ja))
-- parts(en) [(ja)](https://github.com/chirimen-oh/chirimen-oh.github.io/wiki/parts(ja))
+- parts[(en)](https://github.com/chirimen-oh/chirimen-oh.github.io/wiki/parts(en)) [(ja)](https://github.com/chirimen-oh/chirimen-oh.github.io/wiki/parts(ja))
