@@ -1,1 +1,41 @@
-T.B.D.
+This page is a list of parts which is checked to connect to GPIO and I2C port of CHIRIMEN. Please let us know the condition of your parts.
+
+- `Parts` puts your pats name and URL. You do not need to inform us parts if it is ordinary.
+
+
+- Please puts URL like below for `Circuit` and `Sample Code`. We are correcting both information that `how did you connected to circuit it` and `how you wrote code` because there are many cases unworked just only directly connected to a device.
+
+_`[Circuit](URL)`_
+_`[Sample Code](URL)`_
+
+
+# Parts list. Directly connected to GPIO port of CHIRIMEN with web GPIO API
+
+|Parts Name|Circuit|Sample Code|Firmware|Comment|
+|:---|:---|:----------|:---|:---|
+|LED |[Circuit](http://fabble.cc/chirimenedu/chirimenhelloworld)|[Sample code](https://github.com/chirimen-oh/examples/tree/master/LEDblink)|[CMN2015-1_B2GOS-20160808](https://github.com/chirimen-oh/release/releases/tag/CMN2015-1_B2GOS-20160808)|It's worked. LED which 3mm or 5mm shell type and whether surface-mounting type or not is connected when Anode connects to GPIO, Cathode connects to GND, puts resistance(200Ω-1kΩ) between Anode and GPIO. But it will light before the application starts. So I recommend to connect Pulldown port initially.|
+|Tact switches of Momentary type |[Circuit](https://fabble.cc/chirimenedu/chirimenpushbutton)|[Sample code](https://github.com/chirimen-oh/examples/tree/master/button)|[CMN2015-1_B2GOS-20160808](https://github.com/chirimen-oh/release/releases/tag/CMN2015-1_B2GOS-20160808)|It's worked. Any tact switches of Momentary type are successfully connected. It's required to connect Pullup port if you want to do same as sample.|
+
+
+# Parts lists. Directly connected to CHIRIMEN with web I2C API
+
+
+|Parts Name|Circuit|Sample code|Firmware|Comment|
+|:---|:---|:----------|:---|:---|
+|[MCP4018](http://akizukidenshi.com/catalog/g/gI-07610/)|[Circuit](http://qiita.com/tadfmac/items/04257bfe982ba0f050bb)|[Sample code](http://qiita.com/tadfmac/items/04257bfe982ba0f050bb)|[CMN2015-1_B2GOS-20160808](https://github.com/chirimen-oh/release/releases/tag/CMN2015-1_B2GOS-20160808)|Confirmed only write. Confirmed to continue 5 hours to write between 30ms interval.|
+|[PAJ7620(Grove Gesture V1.0)](http://wiki.seeed.cc/Grove-Gesture_v1.0/)|[Circuit](http://fabble.cc/tadfmac/chirimen-i2c-paj7620-gesture)|[Sample code](https://github.com/chirimen-oh/examples/tree/master/i2c-PAJ7620-Gesture)|[CMN2015-1_B2GOS-20160808](https://github.com/chirimen-oh/release/releases/tag/CMN2015-1_B2GOS-20160808)|Only enabled basic gesture. And confirmed how I expected. connected to VDD 3.3v.|
+|[Grove I2C OLED Display](https://www.seeedstudio.com/grove-oled-display-12864-p-781.html)|[Circuit(WIP)]()|[Sample code](https://github.com/tadfmac/examples/tree/oled_display/i2c-PAJ7620-Gesture)|[CMN2015-1_B2GOS-20160808](https://github.com/chirimen-oh/release/releases/tag/CMN2015-1_B2GOS-20160808)|Very low performance. It costs approximately 15s for write 8 and approximately 10s for write 10 by my writing character sample. Connected to VDD 3.3.|
+|[SRF02 (Ultrasonic sensor)](http://akizukidenshi.com/catalog/g/gM-06685/)|[Circuit](http://fabble.cc/chirimenedu/chirimeni2csensor)|[Sample code](https://github.com/chirimen-oh/examples/tree/master/i2c-SRF02)|[CMN2015-1_B2GOS-20160808](https://github.com/chirimen-oh/release/releases/tag/CMN2015-1_B2GOS-20160808)|It's worked. Connected to VDD 5v.|
+|[ADT7410 (Temperature sensor)](http://akizukidenshi.com/catalog/g/gM-06675/)|[Circuit](http://fabble.cc/chirimenedu/chirimeni2csensor)|[Sample code](https://github.com/chirimen-oh/examples/tree/master/i2c-ADT7410)|[CMN2015-1_B2GOS-20160808](https://github.com/chirimen-oh/release/releases/tag/CMN2015-1_B2GOS-20160808)|It's worked. But the sensor is later catching up with temperature when connected to VDD 3.3v. I suppose to be specification of ADT7410.|
+|[S11059-02DT (Digital Color Sensor)](http://akizukidenshi.com/catalog/g/gK-08316/)|[Circuit](http://fabble.cc/chirimenedu/chirimeni2csensor)|[Sample code](https://github.com/chirimen-oh/examples/tree/master/i2c-S11059)|[CMN2015-1_B2GOS-20160808](https://github.com/chirimen-oh/release/releases/tag/CMN2015-1_B2GOS-20160808)|It's worked. Connected to VDD 3.3v.|
+|[Grove I2C Digital light sensor](https://www.switch-science.com/catalog/1174/)|[Circuit](http://fabble.cc/chirimenedu/chirimeni2csensor)|[Sample code](https://github.com/chirimen-oh/examples/tree/master/i2c-grove-light)|[CMN2015-1_B2GOS-20160808](https://github.com/chirimen-oh/release/releases/tag/CMN2015-1_B2GOS-20160808)|It's worked. Connected to VDD 3.3v.|
+|[PCA9685 (PWM/Servo Deriver)](https://www.switch-science.com/catalog/961/)|[Circuit](https://fabble.cc/chirimenedu/chirimenservo)|[Sample code](https://github.com/chirimen-oh/examples/tree/master/i2c-PCA9685)|[CMN2015-1_B2GOS-20160808](https://github.com/chirimen-oh/release/releases/tag/CMN2015-1_B2GOS-20160808)|It's worked when connected to [SG90 (Servomotor)](http://akizukidenshi.com/catalog/g/gM-08761/) and to VDD 5v. Note: You also need to supply 5v V "terminal".|
+|[Grove I2C three-axis acceleration sensor, powered by ADXL345](https://www.switch-science.com/catalog/972/)|[Circuit](https://fabble.cc/chirimenedu/chirimeni2csensor-v2)|[Sample code](https://github.com/chirimen-oh/examples/tree/master/i2c-grove-accelerometer)|[CMN2015-1_B2GOS-20160808](https://github.com/chirimen-oh/release/releases/tag/CMN2015-1_B2GOS-20160808)|It's worked. Connected to VDD 3.3v.|
+
+
+# Parts lists.　Connect CHIRIMEN via PWM, ADC driver or etc.
+
+
+|Parts Name|Circuit|Sample|Firmware|Comment|
+|:---|:---|:----------|:---|:---|
+|[SG90 (Servomotor)](http://akizukidenshi.com/catalog/g/gM-08761/)|[Circuit](https://fabble.cc/chirimenedu/chirimenservo)|[Sample code](https://github.com/chirimen-oh/examples/tree/master/i2c-PCA9685)|[CMN2015-1_B2GOS-20160808](https://github.com/chirimen-oh/release/releases/tag/CMN2015-1_B2GOS-20160808)|It's worked when [PCA9685 (PWM/Servo driver)](https://www.switch-science.com/catalog/961/) connected to I2C.|
