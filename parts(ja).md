@@ -27,7 +27,7 @@ CHIRIMENのGPIOポート、I2Cポートに接続確認したパーツの一覧�
 |[Grove I2C デジタル光センサー](https://www.switch-science.com/catalog/1174/)|[回路](https://github.com/naokisekiguchi/WoTsignageText/blob/master/images/groveLightBreadboard.png)|[サンプルコード](https://github.com/chirimen-oh/examples/tree/master/i2c-grove-light)|[CMN2015-1_B2GOS-20160808](https://github.com/chirimen-oh/release/releases/tag/CMN2015-1_B2GOS-20160808)|特に問題なく期待動作 ※VDD 3.3V接続|
 |[PCA9685 (PWM/サーボ ドライバー)](https://www.switch-science.com/catalog/961/)|[回路](https://github.com/naokisekiguchi/WoTsignageText/blob/master/chirimenServo.md)|[サンプルコード](https://github.com/chirimen-oh/examples/tree/master/i2c-PCA9685)|[CMN2015-1_B2GOS-20160808](https://github.com/chirimen-oh/release/releases/tag/CMN2015-1_B2GOS-20160808)|[SG90 (サーボモーター)](http://akizukidenshi.com/catalog/g/gM-08761/)を接続して動作。特に問題なく期待動作 ※VDD 5V接続、V+端子にも5V供給が必要。詳細は回路URL参照|
 |[Grove I2C 三軸加速度センサ ADXL345搭載](https://www.switch-science.com/catalog/972/)|[回路](https://github.com/chirimen-oh/CHIRIMEN-tools/blob/master/Fritzing/SampleSketch_breadboard.jpg)|[サンプルコード](https://github.com/chirimen-oh/examples/tree/master/i2c-grove-accelerometer)|[CMN2015-1_B2GOS-20160808](https://github.com/chirimen-oh/release/releases/tag/CMN2015-1_B2GOS-20160808)|[特に問題なく期待動作 ※VDD 3.3V接続|
-
+|[Adafruit ADS2015 4ch ADC](https://www.adafruit.com/products/1083)|[回路](https://gist.github.com/tadfmac/aa66441a66506c6c2063c3094686dcaf)|[サンプルコード](https://github.com/tadfmac/chirimen-expr/tree/master/expr/i2ctest-ADS1015)|[CMN2015-1_B2GOS-20170120](https://github.com/chirimen-oh/release/releases/tag/CMN2015-1_B2GOS-20170120)|[特に問題なく期待動作 ※VDD 3.3V接続|
 
 # CHIRIMENにPWMやADCドライバ等を経由して接続し動作確認したパーツの一覧
 
