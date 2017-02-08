@@ -39,3 +39,4 @@ _`[Sample Code](URL)`_
 |Parts Name|Circuit|Sample|Firmware|Comment|
 |:---|:---|:----------|:---|:---|
 |[SG90 (Servomotor)](http://akizukidenshi.com/catalog/g/gM-08761/)|[Circuit](https://github.com/naokisekiguchi/WoTsignageText/blob/master/chirimenServo.md)|[Sample code](https://github.com/chirimen-oh/examples/tree/master/i2c-PCA9685)|[CMN2015-1_B2GOS-20160808](https://github.com/chirimen-oh/release/releases/tag/CMN2015-1_B2GOS-20160808)|It's worked when [PCA9685 (PWM/Servo driver)](https://www.switch-science.com/catalog/961/) connected to I2C.|
+|Potentiometer|[Circuit](https://gist.github.com/tadfmac/aa66441a66506c6c2063c3094686dcaf)|[Sample code](https://github.com/tadfmac/chirimen-expr/tree/master/expr/i2ctest-ADS1015)|[CMN2015-1_B2GOS-20170120](https://github.com/chirimen-oh/release/releases/tag/CMN2015-1_B2GOS-20170120)|It's worked via ADS2015 (ADC) connected to I2C.|
