@@ -3,10 +3,10 @@ This page is a list of parts which is checked to connect to GPIO and I2C port of
 - `Parts` puts your pats name and URL. You do not need to inform us parts if it is ordinary.
 
 
-- Please puts URL like below for `Schematic` and `Sample Code`. We are correcting both information that `how did you connected to schematic it` and `how you wrote code` because there are many cases unworked just only directly connected to a device.
+- Please puts URL like below for `Schematic` and `Example`. We are correcting both information that `how did you connected to schematic it` and `how you wrote code` because there are many cases unworked just only directly connected to a device.
 
 _`[Schematic](URL)`_
-_`[Sample Code](URL)`_
+_`[Example](URL)`_
 
 
 # Parts list. Directly connected to GPIO port of CHIRIMEN with web GPIO API
