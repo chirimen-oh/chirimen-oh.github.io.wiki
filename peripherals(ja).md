@@ -37,6 +37,10 @@
 |iiyama|[proLite GB2888UHSU](http://www.iiyama.co.jp/products/lcd/28/GB2888UHSU/)|問題なく動作|
 |PLILOW|[7inch TFT LCD COLOR MONITOR](http://robotbase.en.alibaba.com/product/1219795105-217010523/7_inch_Color_TFT_LCD_Monitor.html)|問題なく動作|
 |cocopar|[s5-800](https://www.amazon.co.jp/gp/product/B00WGVL4R4/ref=oh_aui_detailpage_o04_s00?ie=UTF8&psc=1)|初期状態では上下左右見切れあり。解像度設定の問題（800x480）のため、下記対応で解決することは確認済み。<br />[TV接続時に画面が切れる #1](https://github.com/chirimen-oh/Support-And-FAQ/issues/1)<br />もちろん、タッチパネルはそのままでは不能|
+|cocopar|[71024car-adapter](https://www.amazon.co.jp/gp/product/B01D04HJHE/ref=oh_aui_detailpage_o04_s00?ie=UTF8&psc=1)|見切れなく画面全体に写る。縦が多少延びるのと、解像度が1024×600のため小さな文字は潰れる|
+
+
+
 
 ### USB 電源アダプタ
 
