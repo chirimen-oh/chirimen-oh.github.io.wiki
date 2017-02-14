@@ -38,6 +38,9 @@
 |PLILOW|[7inch TFT LCD COLOR MONITOR](http://robotbase.en.alibaba.com/product/1219795105-217010523/7_inch_Color_TFT_LCD_Monitor.html)| Works with no broblems. |
 |cocopar|[s5-800](https://www.amazon.co.jp/gp/product/B00WGVL4R4/ref=oh_aui_detailpage_o04_s00?ie=UTF8&psc=1)| Occurs vertically and horizontally cutting off on default setting. It can be solved by changing resolutions monitor(default is 800x480).  See here for more details. [TV接続時に画面が切れる #1](https://github.com/chirimen-oh/Support-And-FAQ/issues/1)<br />Of course, touched panel can not work with default.|
 |aitendo|[SET-6802V2-L070](http://www.aitendo.com/product/11853)|Occurs vertically and horizontally cutting off on default setting. And will check [TV接続時に画面が切れる #1](https://github.com/chirimen-oh/Support-And-FAQ/issues/1) can solve or not.|
+|cocopar|[71024car-adapter](https://www.amazon.co.jp/gp/product/B01D04HJHE/ref=oh_aui_detailpage_o04_s00?ie=UTF8&psc=1)|It appears on the whole screen. However, since the length extends somewhat and the resolution is 1024 × 600, small letters collapse|
+
+
 
 ### USB Power Adaptor
 
