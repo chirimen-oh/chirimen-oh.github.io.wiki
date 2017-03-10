@@ -13,7 +13,7 @@ CHIRIMENのGPIOポート、I2Cポートに接続確認したパーツの一覧�
 |:---|:---|:----------|:---|:---|
 |LED |[回路](https://github.com/naokisekiguchi/WoTsignageText/blob/master/images/ledBlinkBreadboard.png)|[サンプルコード](https://github.com/chirimen-oh/examples/tree/master/LEDblink)|[CMN2015-1_B2GOS-20160808](https://github.com/chirimen-oh/release/releases/tag/CMN2015-1_B2GOS-20160808)|特に問題なく動作。LEDについては5mm砲弾型、3mm砲弾型、表面実装問わずGPIOポートに200Ω〜1KΩ程度の抵抗（LEDのカラーや種類により発光に適した抵抗値が異なる）を経由してアノードを接続、カソードをGNDに接続することで動作可能。アプリ起動前から微妙に光ってしまうので初期Pulldownポートに接続推奨|
 |タクトスイッチ(モーメンタリ) |[回路](https://github.com/naokisekiguchi/WoTsignageText/blob/master/images/tactSwitchBreadboard.png)|[サンプルコード](https://github.com/chirimen-oh/examples/tree/master/button)|[CMN2015-1_B2GOS-20160808](https://github.com/chirimen-oh/release/releases/tag/CMN2015-1_B2GOS-20160808)|特に問題なく動作。モーメンタリタイプのタクトスイッチであれば、形状問わず接続、同様動作が可能。今回動作確認したサンプルと同じ動作を実施するためには、Pullupポートに接続する必要がある|
-|TA7291P (Motor Driver)|[回路](http://chrmn.dfm.lrv.jp/assets/TA7291P-schematic.png)|サンプルコード(T.B.D.)|[CMN2015-1_B2GOS-20170301](https://github.com/chirimen-oh/release/releases/tag/CMN2015-1_B2GOS-20170301)|特に問題なく動作。|
+|[TA7291P (Motor Driver)](http://akizukidenshi.com/catalog/g/gI-02001/)|[回路](http://chrmn.dfm.lrv.jp/assets/TA7291P-schematic.png)|サンプルコード(T.B.D.)|[CMN2015-1_B2GOS-20170301](https://github.com/chirimen-oh/release/releases/tag/CMN2015-1_B2GOS-20170301)|特に問題なく動作。|
 
 # CHIRIMENのI2Cポートに直接接続（回路形成）しWeb I2C API 経由で動作確認したパーツの一覧
 
